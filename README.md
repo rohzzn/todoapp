@@ -1,4 +1,7 @@
 # Todo App
+
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 This is a minimal TODO iOS app built using Swift. The app allows you to add tasks that you need to complete and mark them as completed when done.
 
 ### Features
